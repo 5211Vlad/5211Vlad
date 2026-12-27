@@ -10,6 +10,8 @@ Computational Physics · Scientific Software · Intelligent Systems
 
 [Research publications](#research-publications) · [Technology demonstrations](#technology-demonstrations) · [Collaboration](#collaboration)
 
+[LinkedIn](https://www.linkedin.com/in/allen-shemwell-ii-204a632b5/) · [ORCID](https://orcid.org/0009-0004-4661-6342) · [Hugging Face](https://huggingface.co/EtherForge) · [Intelligence Research Lab](https://huggingface.co/spaces/EtherForge/EtherForge-Cognitive-Lab) · [Product portfolio](https://github.com/5211Vlad/ETherForgeProducts)
+
 </div>
 
 ---
@@ -37,6 +39,12 @@ Five publicly available research preprints investigate face-centered cubic (FCC)
 These are independent research preprints hosted on Zenodo, not peer-reviewed journal articles. Their results concern specified mathematical and computational models; independent validation remains an important objective. Consult the linked records for detailed methods, results and accompanying materials.
 
 ## Technology demonstrations
+
+### EtherForge · Intelligence Research Lab
+
+[Explore the interactive laboratory on Hugging Face](https://huggingface.co/spaces/EtherForge/EtherForge-Cognitive-Lab).
+
+Three browser-based educational exhibits explore robust safety control, memory resilience and evidence-based scientific reasoning. They use public-safe models, not proprietary implementations or private experimental benchmark results.
 
 ### VoxEcho · Acoustics Lab
 
@@ -81,7 +89,7 @@ I welcome conversations about:
 - Technology development and potential licensing
 - Practical engineering and software projects
 
-Use my [GitHub profile](https://github.com/5211Vlad) or the contact routes in the [EtherForge public portfolio](https://github.com/5211Vlad/ETherForgeProducts) to connect.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/allen-shemwell-ii-204a632b5/) or through the [EtherForge public portfolio](https://github.com/5211Vlad/ETherForgeProducts). My public researcher identifier is [ORCID 0009-0004-4661-6342](https://orcid.org/0009-0004-4661-6342).
 
 ## Public research policy
 
